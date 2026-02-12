@@ -1,0 +1,9 @@
+{
+    "server_address": "pridedmr.net",
+    "server_port": 62031,
+    "password": "YOUR_DMR_PASSWORD_HERE",
+    "client_id": 1234567890,
+    "discord_token": "YOUR_DISCORD_BOT_TOKEN_HERE",
+    "discord_guild_id": "YOUR_DISCORD_GUILD_ID_HERE",
+    "discord_channel_id": "YOUR_DISCORD_CHANNEL_ID_HERE"
+}
